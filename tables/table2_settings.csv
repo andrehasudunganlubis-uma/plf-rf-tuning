@@ -1,0 +1,14 @@
+Component,Parameter,Value
+Search space,n_estimators,"50 – 200, integer"
+Search space,max_depth,"3 – 30, integer"
+Search space,min_samples_leaf,"1 – 10, integer"
+Search space,max_features,"0.05 – 1.0, continuous (fraction of features)"
+Random search (RS),Candidates × iterations,8 × 11 = 88 full-fidelity evaluations
+PLF,Training fraction,"0.10 → 0.40, linear in iteration; fresh stratified subset per iteration"
+PLF,Top-k promotion,k = 5 (+5 full-fidelity evaluations)
+DSA,Parameters,"P = 0.5, FP = 0.618, population 8, 5 iterations (88 evaluations)"
+Successive halving (SH),Rungs,"η = 2, candidates [64, 32, 16, 8], training fractions [0.1, 0.2, 0.4, 0.8] (120 evaluations)"
+Protocol,Fitness,F1-score (positive class) on one fixed validation set
+Protocol,Data split,test 20%; validation 20% of the remainder; stratified
+Protocol,Replication,"10 runs (seeds derived from master seed 2026), paired across methods"
+Protocol,Row cap,"30,000 rows per dataset (stratified subsample)"

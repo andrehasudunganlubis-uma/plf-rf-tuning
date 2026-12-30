@@ -1,0 +1,10 @@
+Comparison (A vs B),Dataset,ΔF1,95% CI,Within ±0.01,Cost saving (%),Time saving (%)
+RS-PLF vs RS,Adult,−0.0003,"[−0.0038, 0.0031]",Yes,68.8,67.4
+RS-PLF vs RS,Covertype,−0.0026,"[−0.0067, 0.0015]",Yes,68.2,63.9
+RS-PLF vs RS,HIGGS,−0.0005,"[−0.0038, 0.0027]",Yes,71.4,74.8
+DSA-PLF vs DSA,Adult,−0.0039,"[−0.0094, 0.0015]",Yes,58.2,60.6
+DSA-PLF vs DSA,Covertype,−0.0045,"[−0.0095, 0.0005]",Yes,71.3,68.3
+DSA-PLF vs DSA,HIGGS,0.0000,"[−0.0016, 0.0015]",Yes,64.7,67.6
+SH vs RS-PLF,Adult,−0.0010,"[−0.0054, 0.0034]",Yes,−6.2,−10.0
+SH vs RS-PLF,Covertype,0.0033,"[−0.0025, 0.0090]",Yes,−2.3,−14.4
+SH vs RS-PLF,HIGGS,0.0017,"[−0.0002, 0.0035]",Yes,29.7,26.5

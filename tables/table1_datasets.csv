@@ -1,0 +1,4 @@
+Dataset,Source,Raw rows,Rows used,Features,Class 0,Class 1,Positive rate,Train / Val / Test
+Adult,OpenML 'adult' v2 [7],48842,30000,108,22822,7178,0.2393,19200 / 4800 / 6000
+Covertype,scikit-learn fetch_covtype [8]; binarized: class 2 vs. rest,581012,30000,54,15372,14628,0.4876,19200 / 4800 / 6000
+HIGGS,OpenML ID 23512 [9],98050,30000,28,14143,15857,0.5286,19200 / 4800 / 6000
